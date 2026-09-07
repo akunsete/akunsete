@@ -1,6 +1,6 @@
 ## Hey there 👋
 
-I’m a 15-year-old who is focused on learning and growing in the world of programming, especially front-end development.  
+I’m a 16-year-old who is focused on learning and growing in the world of programming, especially front-end development.  
 My goals include improving my coding skills and building strong teamwork collaboration.  
 I believe every project opens new opportunities for experience, creativity, and growth. 🚀
 
